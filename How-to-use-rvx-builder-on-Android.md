@@ -1,21 +1,73 @@
-Thanks to @shrihanDev, now theres an automatic script!
+How to install rvx-builder for the first time
+==
+1. Firstly, you have to install Termux. To do this, you have to install [F-Droid](https://f-droid.org/packages/com.termux/).
 
-Firstly, you have to install Termux. To do this, you have to install [F-Droid](https://f-droid.org/packages/com.termux/).
+2. After that, you have to run these commands:
 
-After that, you have to run these commands:
+```
+curl -sLo rvx-builder.sh https://raw.githubusercontent.com/inotia00/rvx-builder/revanced-extended/android-interface.sh && chmod +x rvx-builder.sh && ./rvx-builder.sh
+```
 
-    curl -sLo rvx-builder.sh https://raw.githubusercontent.com/inotia00/rvx-builder/revanced-extended/android-interface.sh
-    chmod +x rvx-builder.sh
-    ./rvx-builder.sh
+※ If an error occurs, enter it line by line: 
+```
+curl -sLo rvx-builder.sh https://raw.githubusercontent.com/inotia00/rvx-builder/revanced-extended/android-interface.sh
+```
+```
+chmod +x rvx-builder.sh
+```
+```
+./rvx-builder.sh
+```
 
-After running `./rvx-builder.sh`, it should start installing!
+※ During initial installation, termux will ask if you want to update additional packages. (Enter Y or N.)
 
-If you want to run it in the future, just run `./rvx-builder.sh` again.
+3. After installing, `rvx-builder` will run automatically!
 
-For updating, use `./rvx-builder.sh update` and for reinstalling, use `./rvx-builder.sh reinstall` (they both do different things).
+Run command
+==
+When to run rvx-builder in termux, just type these commands:
+```
+./rvx-builder.sh run
+```
 
-If you want to see other commands, use `./rvx-builder.sh help`
+Update command
+==
+If there is an update of rvx-builder, just type these commands:
+```
+./rvx-builder.sh update && ./rvx-builder.sh run
+```
 
-You now can build ReVanced Extended with rvx-builder!
+Reinstall command
+==
+When an issue occurs so you need to reinstall rvx-builder, just type these commands:
+```
+./rvx-builder.sh reinstall && ./rvx-builder.sh run
+```
 
-※ The base of the wiki is [reisxd/revanced-builder](https://github.com/reisxd/revanced-builder/wiki/How-to-use-revanced-builder-on-Android)
+Troubleshooting
+==
+1. If you get an error when installing rvx-builder for the first time
+- Check if termux is downloaded from [F-Droid](https://f-droid.org/packages/com.termux/).
+- Try reinstalling termux
+- Try changing vpn/dns
+- Try entering the following command:
+```
+apt-get autoremove nodejs-lts -y && pkg install nodejs-lts -y && apt-get autoremove openjdk-17 -y && pkg install openjdk-17 -y && ./rvx-builder.sh run
+```
+
+2. If you used rvx-builder without issues before, but the issue occurred while using it again
+- reinstall rvx-builder:
+```
+./rvx-builder.sh reinstall && ./rvx-builder.sh run
+```
+
+3. If an issue occurs during the patching process
+- Read the [Common document](https://github.com/inotia00/revanced-documentation/wiki/Before-start-(Prerequisites)#common) again.
+- Make sure termux has battery optimization exclusions.
+- Make sure your device has `arm64-v8a` architecture. (Probably, other architectures are not supported.)
+- reinstall rvx-builder:
+```
+./rvx-builder.sh reinstall && ./rvx-builder.sh run
+```
+
+※ Please report any other issues on the [github issues page](https://github.com/inotia00/rvx-builder/issues).
