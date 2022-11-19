@@ -70,4 +70,4 @@ apt-get autoremove nodejs-lts -y && pkg install nodejs-lts -y && apt-get autorem
 ./rvx-builder.sh reinstall && ./rvx-builder.sh run
 ```
 
-※ Please report any other issues on the [github issues page](https://github.com/inotia00/rvx-builder/issues).
+※ If you encounter any other issues, please report them on the [github issues page](https://github.com/inotia00/rvx-builder/issues).
