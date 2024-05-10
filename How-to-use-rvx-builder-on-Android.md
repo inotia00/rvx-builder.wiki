@@ -29,6 +29,10 @@ When to run rvx-builder in termux, just type these commands:
 ```
 ./rvx-builder.sh run
 ```
+or
+```
+rvx
+```
 
 Update command
 ==
@@ -36,12 +40,20 @@ If there is an update of rvx-builder, just type these commands:
 ```
 ./rvx-builder.sh update && ./rvx-builder.sh run
 ```
+or
+```
+rvxup
+```
 
 Reinstall command
 ==
 When an issue occurs so you need to reinstall rvx-builder, just type these commands:
 ```
 ./rvx-builder.sh reinstall && ./rvx-builder.sh run
+```
+or
+```
+rvxre
 ```
 
 Troubleshooting
@@ -68,6 +80,10 @@ apt-get autoremove nodejs-lts -y && pkg install nodejs-lts -y && apt-get autorem
 - reinstall rvx-builder:
 ```
 ./rvx-builder.sh reinstall && ./rvx-builder.sh run
+```
+or
+```
+rvxre
 ```
 
 ※ If you encounter any other issues, please report them on the [github issues page](https://github.com/inotia00/rvx-builder/issues).
