@@ -1,6 +1,6 @@
 How to install rvx-builder for the first time
 ==
-1. Firstly, you have to install Termux. To do this, you have to install [Github](https://github.com/Termux-Monet/termux-monet/releases/latest).
+1. Firstly, you have to install Termux. To do this, you have to install Termux from [Github](https://github.com/Termux-Monet/termux-monet/releases/latest).
 
 2. After that, you have to run these commands:
 
