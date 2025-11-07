@@ -1,6 +1,6 @@
 How to install rvx-builder for the first time
 ==
-1. Firstly, you have to install Termux. To do this, you have to install [F-Droid](https://f-droid.org/packages/com.termux/).
+1. Firstly, you have to install Termux. To do this, you have to install [Github](https://github.com/Termux-Monet/termux-monet/releases/latest).
 
 2. After that, you have to run these commands:
 
@@ -59,7 +59,7 @@ rvxre
 Troubleshooting
 ==
 1. If you get an error when installing rvx-builder for the first time
-- Check if termux is downloaded from [F-Droid](https://f-droid.org/packages/com.termux/).
+- Check if termux is downloaded from [Github](https://github.com/Termux-Monet/termux-monet/releases/latest).
 - Try reinstalling termux
 - Try changing vpn/dns
 - Try entering the following command:
